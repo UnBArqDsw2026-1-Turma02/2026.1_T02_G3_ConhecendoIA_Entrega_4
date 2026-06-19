@@ -1,4 +1,4 @@
-** Projetos - Período   2026.1
+# Projetos - Período   2026.1
 
 Segue a lista de projetos desse período letivo:
 
